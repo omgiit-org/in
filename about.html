@@ -1,0 +1,2402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Institute - OMGIIT</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Poppins:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+
+    <style>
+        /* ==========================================
+   OMGIIT WEBSITE - GLOBAL CSS
+========================================== */
+    :root {
+      --accent: #f4b400;
+      --dark: #071a33;
+      --light: #f5f8fc;
+      --text: #526071;
+      --primary: #FF5C28;
+      --primary-light: #FF7A45;
+      --secondary: #FF9A3C;
+      --text-dark: #1A0A00;
+      --text-gray: #8A4A2A;
+      --bg-gradient-start: #FFF7F4;
+      --bg-gradient-end: #FFF0EA;
+      --success: #28a745;
+      --error: #dc3545;
+      --white: #ffffff;
+    --primary: #003366;
+    --navy: #071a35;
+    --secondary: #123c70;
+    --accent: #ffb703;
+    --orange: #ff9800;
+    --white: #ffffff;
+    --light: #edf5ff;
+    --text: #17365d;
+    --shadow: 0 8px 25px rgba(0,0,0,0.18);
+    }
+
+/* GLOBAL BOX SIZING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html {
+      scroll-behavior: smooth;
+}
+
+  
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8ef;
+    color: #333;
+    overflow-x: hidden;
+}
+
+    
+/* Animetion */
+#network {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+/* Animetion */
+
+/* ==========================================
+   CONTENT SECTION
+========================================== */
+
+.content {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.content h1 {
+    color: #e87518;
+    font-size: clamp(28px, 5vw, 52px);
+    text-shadow: 0 2px 12px #ffd4a5;
+}
+
+.content h2 {
+    color: #f18a32;
+    margin-top: 15px;
+}
+
+.content p {
+    color: #66513e;
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+/* ==========================================
+   GOVERNMENT TOP BAR
+========================================== */
+
+.gov-top-bar-container {
+    background: #040e1c;
+    width: 100%;
+    min-height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7px 24px;
+    gap: 12px;
+    flex-wrap: wrap;
+    color: white;
+    font-size: 14px;
+}
+
+.gov-top-bar-container p {
+    margin: 0;
+}
+
+/* ==========================================
+   MAIN NAVBAR
+========================================== */
+
+.navbar {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+
+    background: linear-gradient(
+        135deg,
+        #071a35,
+        #123c70,
+        #071a35
+    ) !important;
+
+    padding: 10px 0;
+
+    box-shadow: 0 4px 18px rgba(0,0,0,0.20);
+
+    transition: background 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.navbar > .container {
+    display: flex;
+    align-items: center;
+}
+
+/* ==========================================
+   INSTITUTE BRAND AND LOGO
+========================================== */
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+
+    color: var(--white) !important;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+/* LOGO - NO BACKGROUND / NO BORDER */
+
+.navbar-brand img,
+.institute-logo,
+.institute0-logo {
+
+    width: 55px;
+    height: 55px;
+
+    object-fit: contain;
+    display: block;
+
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+
+    transition: transform 0.4s ease;
+}
+
+/* LOGO ANIMATION */
+
+.navbar-brand:hover img {
+    transform: scale(1.10) rotate(-4deg);
+}
+
+.navbar-brand:hover {
+    color: var(--accent) !important;
+    transform: translateY(-2px);
+}
+
+/* BRAND TEXT */
+
+.navbar-brand span {
+    color: var(--accent);
+}
+
+/* ==========================================
+   NAVIGATION MENU
+========================================== */
+
+.navbar .navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.navbar .nav-link {
+    position: relative;
+
+    color: var(--white) !important;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    padding: 12px 13px !important;
+
+    border-radius: 6px;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+/* UNDERLINE ANIMATION */
+
+.navbar .nav-link::before {
+    content: "";
+
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--accent);
+    border-radius: 5px;
+
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover::before,
+.navbar .nav-link.active::before {
+    width: 65%;
+}
+
+/* MENU HOVER */
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--accent) !important;
+    background: rgba(255,255,255,0.08);
+    transform: translateY(-2px);
+}
+
+/* DROPDOWN ARROW */
+
+.navbar .dropdown-toggle::after {
+    margin-left: 7px;
+    vertical-align: middle;
+    transition: transform 0.3s ease;
+}
+
+.navbar .dropdown.show > .dropdown-toggle::after {
+    transform: rotate(180deg);
+}
+
+/* ==========================================
+   MAIN DROPDOWN MENU
+========================================== */
+
+.navbar .dropdown-menu {
+    display: block;
+
+    min-width: 245px;
+    padding: 8px 0;
+    margin-top: 8px;
+
+    background: var(--white);
+
+    border: none;
+    border-radius: 9px;
+
+    box-shadow: var(--shadow);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(12px);
+
+    transition: opacity 0.25s ease,
+                transform 0.25s ease,
+                visibility 0.25s ease;
+}
+
+/* DROPDOWN OPEN */
+
+.navbar .dropdown-menu.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+/* DROPDOWN ITEMS */
+
+.navbar .dropdown-item {
+    position: relative;
+
+    display: block;
+
+    color: var(--text);
+
+    font-size: 13.5px;
+    font-weight: 600;
+
+    padding: 11px 18px 11px 22px;
+
+    transition: all 0.25s ease;
+}
+
+/* LEFT BORDER ANIMATION */
+
+.navbar .dropdown-item::before {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    top: 0;
+
+    width: 3px;
+    height: 100%;
+
+    background: var(--orange);
+
+    transform: scaleY(0);
+    transition: transform 0.25s ease;
+}
+
+/* ITEM HOVER */
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+    color: #0755a5;
+    background: var(--light);
+    padding-left: 29px;
+}
+
+.navbar .dropdown-item:hover::before,
+.navbar .dropdown-item:focus::before {
+    transform: scaleY(1);
+}
+
+/* ==========================================
+   OSOU SUBMENU
+========================================== */
+
+.submenu-parent {
+    position: relative;
+}
+
+/* SUBMENU BOX */
+
+.submenu-parent > .dropdown-menu {
+    position: absolute;
+
+    top: 0;
+    left: 100%;
+
+    margin: 0 0 0 5px;
+
+    min-width: 220px;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateX(12px);
+}
+
+/* DESKTOP SUBMENU HOVER */
+
+@media (min-width: 992px) {
+
+    .submenu-parent:hover > .dropdown-menu,
+    .submenu-parent:focus-within > .dropdown-menu,
+    .submenu-parent > .dropdown-menu.show {
+
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+
+        transform: translateX(0);
+    }
+}
+
+/* SUBMENU ARROW */
+
+.submenu-parent > .dropdown-toggle::after {
+    float: right;
+    margin-top: 7px;
+    transform: rotate(-90deg);
+}
+
+/* ==========================================
+   LOGIN BUTTON
+========================================== */
+
+.login-button {
+
+    background: linear-gradient(
+        135deg,
+        #ffca28,
+        #ff9800
+    ) !important;
+
+    color: #10294a !important;
+
+    border: none !important;
+    outline: none !important;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    padding: 10px 18px;
+
+    border-radius: 30px;
+
+    box-shadow: 0 3px 12px rgba(255,152,0,0.30);
+
+    transition: all 0.35s ease;
+}
+
+/* LOGIN HOVER */
+
+.login-button:hover,
+.login-button:focus {
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #ffca28
+    ) !important;
+
+    color: #071a35 !important;
+
+    transform: translateY(-3px) scale(1.03);
+
+    box-shadow: 0 7px 18px rgba(255,193,7,0.40);
+}
+
+/* LOGIN DROPDOWN */
+
+.login-dropdown-menu {
+    min-width: 250px !important;
+    right: 0;
+    left: auto;
+
+    border-top: 3px solid var(--accent) !important;
+    border-radius: 10px !important;
+
+    padding: 10px 0 !important;
+}
+
+/* LOGIN HEADING */
+
+.login-menu-heading {
+    padding: 9px 16px;
+    color: var(--secondary);
+}
+
+.login-menu-heading h6 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+/* LOGIN ICON */
+
+.role-icon {
+    display: inline-flex;
+
+    width: 30px;
+    height: 30px;
+
+    flex-shrink: 0;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #eaf2ff;
+    color: #1455a0;
+
+    border-radius: 6px;
+    margin-right: 9px;
+
+    transition: all 0.25s ease;
+}
+
+.login-dropdown-menu .dropdown-item {
+    display: flex;
+    align-items: center;
+    padding: 9px 15px;
+}
+
+.login-dropdown-menu .dropdown-item:hover .role-icon {
+    background: var(--secondary);
+    color: white;
+}
+
+/* LOGIN DIVIDER */
+
+.login-dropdown-menu .dropdown-divider {
+    margin: 5px 12px;
+}
+
+/* ==========================================
+   NAVBAR TOGGLER
+========================================== */
+
+.navbar-toggler {
+    padding: 8px 10px;
+
+    border: 1px solid rgba(255,255,255,0.65) !important;
+    border-radius: 7px;
+
+    outline: none !important;
+    box-shadow: none !important;
+
+    transition: all 0.3s ease;
+}
+
+.navbar-toggler:hover {
+    background: rgba(255,193,7,0.15);
+    border-color: var(--accent) !important;
+}
+
+/* CUSTOM HAMBURGER ICON */
+
+.navbar-toggler-icon {
+
+    background-image: none !important;
+
+    position: relative;
+
+    display: inline-block;
+
+    width: 24px;
+    height: 20px;
+
+    background: linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent 9px,
+        white 9px,
+        white 11px,
+        transparent 11px
+    ) !important;
+
+    transition: all 0.3s ease;
+}
+
+/* TOP AND BOTTOM LINES */
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after {
+
+    content: "";
+
+    position: absolute;
+    left: 0;
+
+    width: 24px;
+    height: 2px;
+
+    background: white;
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+.navbar-toggler-icon::before {
+    top: 3px;
+}
+
+.navbar-toggler-icon::after {
+    bottom: 3px;
+}
+
+/* HAMBURGER TO X */
+
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
+    background: transparent !important;
+}
+
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::before {
+    top: 9px;
+    transform: rotate(45deg);
+}
+
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::after {
+    bottom: 9px;
+    transform: rotate(-45deg);
+}
+
+/* ==========================================
+   TABLET AND MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 991.98px) {
+
+    /* NAVBAR */
+
+    .navbar {
+        padding: 8px 12px;
+    }
+
+    .navbar > .container {
+        flex-wrap: wrap;
+    }
+
+    /* BRAND */
+
+    .navbar-brand {
+        font-size: 21px;
+    }
+
+    .navbar-brand img,
+    .institute-logo,
+    .institute0-logo {
+        width: 48px;
+        height: 48px;
+    }
+
+    /* COLLAPSE MENU */
+
+    .navbar .navbar-collapse {
+        flex-basis: 100%;
+        width: 100%;
+
+        background: #0b2547;
+
+        margin-top: 12px;
+        padding: 12px;
+
+        border-radius: 10px;
+
+        box-shadow: 0 8px 20px rgba(0,0,0,0.22);
+
+        max-height: 75vh;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    /* MENU ITEMS */
+
+    .navbar .navbar-nav {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch !important;
+        width: 100%;
+        gap: 3px;
+    }
+
+    .navbar .nav-link {
+        width: 100%;
+        padding: 11px 14px !important;
+    }
+
+    .navbar .nav-link::before {
+        display: none;
+    }
+
+    .navbar .nav-link:hover {
+        padding-left: 20px !important;
+        background: rgba(255,255,255,0.10);
+    }
+
+    /* MOBILE DROPDOWN */
+
+    .navbar .dropdown-menu {
+        display: none;
+
+        position: static !important;
+
+        width: 100%;
+        min-width: 0;
+
+        margin: 3px 0 8px;
+        padding: 5px 0;
+
+        background: #ffffff;
+
+        border-radius: 7px;
+
+        box-shadow: none;
+
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+
+        transform: none !important;
+
+        transition: none;
+    }
+
+    /* OPEN MOBILE DROPDOWN */
+
+    .navbar .dropdown-menu.show {
+        display: block;
+    }
+
+    /* MOBILE SUBMENU */
+
+    .submenu-parent > .dropdown-menu {
+        position: static !important;
+
+        display: none;
+
+        width: auto;
+        min-width: 0;
+
+        margin: 3px 10px 8px 15px;
+
+        background: #f1f5fb;
+
+        border-left: 3px solid var(--accent);
+
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+
+        transform: none !important;
+    }
+
+    .submenu-parent > .dropdown-menu.show {
+        display: block;
+    }
+
+    /* MOBILE SUBMENU ARROW */
+
+    .submenu-parent > .dropdown-toggle::after {
+        transform: rotate(0deg);
+    }
+
+    /* LOGIN BUTTON */
+
+    .navbar .dropdown:has(> .login-button) {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    .login-button {
+        width: 100%;
+        padding: 11px;
+    }
+
+    /* LOGIN DROPDOWN */
+
+    .login-dropdown-menu {
+        position: static !important;
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    /* MOBILE TOP BAR */
+
+    .gov-top-bar-container {
+        justify-content: center;
+        text-align: center;
+        font-size: 13px;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 576px) {
+
+    .navbar {
+        padding: 7px 8px;
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+        gap: 6px;
+    }
+
+    .navbar-brand img,
+    .institute-logo,
+    .institute0-logo {
+        width: 42px;
+        height: 42px;
+    }
+
+    .navbar-toggler {
+        padding: 6px 8px;
+    }
+
+    .navbar .navbar-collapse {
+        padding: 10px;
+        max-height: 70vh;
+    }
+
+    .navbar .nav-link {
+        font-size: 13px;
+    }
+
+    .navbar .dropdown-item {
+        font-size: 13px;
+        padding: 10px 15px;
+    }
+
+    .gov-top-bar-container {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .content {
+        padding: 15px;
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.navbar a:focus-visible,
+.navbar button:focus-visible {
+    outline: 3px solid #ffca28 !important;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+ /* ================= NAVBAR END ================= */
+
+ 
+/* ==========================================
+   OMGIIT PROFESSIONAL EDUCATION FOOTER
+========================================== */
+
+footer {
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #06172e,
+        #0b2c52,
+        #071a35
+    );
+
+    color: #ffffff;
+    padding: 65px 0 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TOP GOLDEN BORDER */
+
+footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        #ff9800,
+        #ffca28,
+        #ffffff,
+        #ffca28,
+        #ff9800
+    );
+
+    background-size: 200% 100%;
+    animation: footerGold 5s linear infinite;
+}
+
+@keyframes footerGold {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 200% 50%;
+    }
+}
+
+/* FOOTER BRAND */
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #ffffff;
+
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    margin-bottom: 20px;
+
+    transition: 0.3s ease;
+}
+
+/* FOOTER LOGO */
+
+.footer-brand img,
+.footer-brand .institute0-logo {
+    width: 65px;
+    height: 65px;
+
+    object-fit: contain;
+
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+
+    border-radius: 0 !important;
+    padding: 0 !important;
+
+    transition: transform 0.4s ease;
+}
+
+.footer-brand:hover img {
+    transform: scale(1.10) rotate(-5deg);
+}
+
+/* BRAND TEXT */
+
+.footer-brand span {
+    color: #ffc107;
+}
+
+/* FOOTER PARAGRAPH */
+
+footer p {
+    color: #cbd6e5;
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin-bottom: 13px;
+}
+
+/* ==========================================
+   FOOTER HEADINGS
+========================================== */
+
+footer h5 {
+    position: relative;
+
+    color: #ffc107;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    margin-bottom: 27px;
+    padding-bottom: 12px;
+
+    letter-spacing: 0.5px;
+}
+
+/* HEADING UNDERLINE */
+
+footer h5::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 45px;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #ff9800,
+        #ffca28
+    );
+
+    border-radius: 5px;
+
+    transition: width 0.3s ease;
+}
+
+footer h5:hover::after {
+    width: 80px;
+}
+
+/* ==========================================
+   QUICK LINKS AND GUIDELINES
+========================================== */
+
+footer .col-lg-2 > a {
+    position: relative;
+
+    display: block;
+
+    color: #cbd6e5;
+    text-decoration: none;
+
+    font-size: 13.5px;
+    font-weight: 500;
+
+    margin-bottom: 13px;
+    padding-left: 17px;
+
+    transition: all 0.3s ease;
+}
+
+/* LINK ARROW */
+
+footer .col-lg-2 > a::before {
+    content: "\f285";
+
+    font-family: "bootstrap-icons";
+
+    position: absolute;
+    left: 0;
+    top: 2px;
+
+    color: #ffb703;
+    font-size: 11px;
+
+    transition: transform 0.3s ease;
+}
+
+/* LINK HOVER */
+
+footer .col-lg-2 > a:hover {
+    color: #ffc107;
+    padding-left: 24px;
+}
+
+footer .col-lg-2 > a:hover::before {
+    transform: translateX(4px);
+}
+
+/* ==========================================
+   SOCIAL MEDIA ICONS
+========================================== */
+
+.social-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.social-links a {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    background: rgba(255,255,255,0.09);
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+
+    text-decoration: none;
+
+    transition: all 0.35s ease;
+}
+
+/* SOCIAL HOVER */
+
+.social-links a:hover {
+    background: #ffc107;
+
+    color: #071a35;
+
+    border-color: #ffc107;
+
+    transform: translateY(-6px) rotate(8deg);
+
+    box-shadow: 0 6px 15px rgba(255,193,7,0.30);
+}
+
+/* ==========================================
+   CONTACT INFORMATION
+========================================== */
+
+footer .col-lg-3 p {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 11px;
+
+    color: #cbd6e5;
+
+    font-size: 13.5px;
+    line-height: 1.7;
+
+    margin-bottom: 15px;
+
+    transition: all 0.3s ease;
+}
+
+/* CONTACT ICON */
+
+footer .col-lg-3 p i {
+    color: #ffc107 !important;
+
+    font-size: 17px;
+
+    min-width: 18px;
+
+    margin-top: 2px;
+}
+
+/* CONTACT HOVER */
+
+footer .col-lg-3 p:hover {
+    color: #ffffff;
+    transform: translateX(4px);
+}
+
+/* ==========================================
+   COPYRIGHT SECTION
+========================================== */
+
+.copyright {
+    position: relative;
+
+    margin-top: 45px;
+    padding: 22px 10px;
+
+    border-top: 1px solid rgba(255,255,255,0.15);
+
+    color: #cbd6e5;
+
+    font-size: 12.5px;
+    line-height: 2;
+
+    text-align: center;
+}
+
+/* COPYRIGHT HIGHLIGHT */
+
+.copyright span {
+    color: #ffc107;
+    font-weight: 700;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991.98px) {
+
+    footer {
+        padding-top: 50px;
+    }
+
+    footer .row {
+        row-gap: 35px !important;
+    }
+
+    .footer-brand {
+        font-size: 24px;
+    }
+
+    footer h5 {
+        margin-bottom: 20px;
+    }
+
+    .copyright {
+        margin-top: 30px;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767.98px) {
+
+    footer {
+        padding-top: 40px;
+    }
+
+    footer .container {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    .footer-brand {
+        font-size: 23px;
+    }
+
+    .footer-brand img {
+        width: 55px;
+        height: 55px;
+    }
+
+    footer p {
+        font-size: 13px;
+    }
+
+    footer h5 {
+        font-size: 16px;
+        margin-bottom: 18px;
+    }
+
+    footer .col-lg-2 > a {
+        font-size: 13px;
+        margin-bottom: 11px;
+    }
+
+    .social-links {
+        gap: 9px;
+    }
+
+    .social-links a {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .copyright {
+        padding: 18px 5px;
+        font-size: 11.5px;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 400px) {
+
+    footer .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .footer-brand {
+        font-size: 20px;
+    }
+
+    .footer-brand img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .social-links a {
+        width: 35px;
+        height: 35px;
+        font-size: 15px;
+    }
+
+    .copyright {
+        font-size: 10.5px;
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+footer a:focus-visible {
+    outline: 3px solid #ffc107;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    footer *,
+    footer *::before,
+    footer *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* FOOTER END */
+
+
+
+ /* ================= SCROLL NOTICE BAR ================= */
+
+.notice-bar {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    background: #f1f5f9;
+    border: 2px solid #ddd;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* Latest Notice Left Side */
+.notice-label {
+    background: orangered;
+    color: white;
+    height: 100%;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap;
+    z-index: 2;
+}
+
+/* Green Blinking Dot */
+.blink-dot {
+    width: 15px;
+    height: 15px;
+    background: #39ff14;
+    border-radius: 50%;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+        box-shadow: 0 0 8px #39ff14;
+    }
+    50% {
+        opacity: 0.2;
+        box-shadow: none;
+    }
+}
+
+/* Scrolling Area */
+.notice-text {
+    flex: 1;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+/* Moving Text */
+.notice-text i {
+    display: inline-block;
+    padding-left: 100%;
+    font-size: 24px;
+    font-style: normal;
+    color: #172554;
+    font-weight: 700;
+    animation: scroll-notice 25s linear infinite;
+}
+
+.notice-text:hover i {
+    animation-play-state: paused;
+}
+
+.notice-text b {
+    color: #0b7a36;
+}
+
+.notice-text img {
+    width: 35px;
+    vertical-align: middle;
+}
+
+@keyframes scroll-notice {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    .notice-bar {
+        height: 40px;
+    }
+
+    .notice-label {
+        padding: 0 9px;
+        font-size: 12px;
+        gap: 5px;
+    }
+
+    .blink-dot {
+        width: 8px;
+        height: 8px;
+    }
+
+    .notice-text i {
+        font-size: 14px;
+        animation-duration: 20s;
+    }
+}
+/* ================= SCROLL NOTICE BAR END ================= */
+
+/* ================= POPUP NOTICE BAR ================= */
+
+/* Overlay */
+.notice-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+  padding: 15px;
+}
+
+/* Popup Box */
+.notice-popup {
+  position: relative;
+  background: #ffffff;
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+  animation: popupShow 0.4s ease;
+}
+
+/* Close Icon */
+.notice-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: #e60023;
+  color: white;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Image */
+.notice-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+/* Text */
+.notice-content {
+  padding: 20px 5px 5px;
+  text-align: center;
+  color: #222;
+}
+
+.notice-content h2 {
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.notice-content p {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.notice-content h3 {
+  color: #e60023;
+}
+
+/* Animation */
+@keyframes popupShow {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+  .notice-popup {
+    padding: 12px;
+    max-width: 100%;
+  }
+
+  .notice-content p {
+    font-size: 14px;
+  }
+}
+
+/* ================= POPUP NOTICE BAR END ================= */
+
+
+/* =========================================================
+   RESPONSIVE NAVBAR + AUTOMATIC MORE MENU (OVERRIDES)
+========================================================= */
+.navbar > .container { gap: 14px; }
+.navbar .navbar-collapse { min-width: 0; }
+.navbar .navbar-nav {
+  flex-wrap: nowrap;
+  min-width: 0;
+  width: 100%;
+  gap: 2px;
+}
+.navbar .navbar-nav > .nav-item { flex: 0 0 auto; }
+.navbar .navbar-nav .nav-link { white-space: nowrap; }
+.navbar .login-nav-item { margin-left: 5px; }
+.navbar .more-nav-item { position: relative; }
+.navbar .more-nav-item > .nav-link {
+  display: flex; align-items: center; gap: 5px;
+  border: 1px solid rgba(255,255,255,.24);
+  background: rgba(255,255,255,.08);
+}
+.navbar .more-nav-item > .dropdown-menu {
+  right: 0; left: auto; min-width: 220px;
+}
+.navbar .more-nav-item > .dropdown-menu .dropdown-item { white-space: nowrap; }
+@media (min-width: 992px) {
+  .navbar > .container { flex-wrap: nowrap; }
+  .navbar .navbar-collapse { display: flex !important; flex: 1 1 auto; }
+  .navbar .navbar-nav { justify-content: flex-end; }
+  .navbar .more-nav-item:hover > .dropdown-menu,
+  .navbar .more-nav-item:focus-within > .dropdown-menu {
+    opacity: 1; visibility: visible; pointer-events: auto;
+    transform: translateY(0);
+  }
+  .navbar .more-nav-item:hover > .nav-link,
+  .navbar .more-nav-item:focus-within > .nav-link {
+    color: var(--accent) !important;
+  }
+}
+@media (max-width: 991.98px) {
+  .navbar .navbar-nav { width: 100%; flex-direction: column; align-items: stretch; }
+  .navbar .navbar-nav > .nav-item { width: 100%; }
+  .navbar .login-nav-item { margin: 8px 0 0; }
+  .navbar .more-nav-item > .dropdown-menu {
+    position: static !important; width: 100%; margin: 3px 0 8px;
+    display: none; opacity: 1; visibility: visible; transform: none;
+    box-shadow: none;
+  }
+  .navbar .more-nav-item > .dropdown-menu.show { display: block; }
+}
+
+/* =========================================================
+   MODERN RESPONSIVE FOOTER
+========================================================= */
+footer {
+  background:
+    radial-gradient(circle at 10% 10%, rgba(255,183,3,.13), transparent 28%),
+    radial-gradient(circle at 90% 80%, rgba(37,99,170,.22), transparent 30%),
+    linear-gradient(135deg,#06152b 0%,#0b2c52 55%,#06172e 100%);
+  padding: 68px 0 0;
+}
+footer .container { position: relative; z-index: 1; }
+footer .row { row-gap: 34px !important; }
+footer .footer-brand { font-size: clamp(21px,2vw,28px); }
+footer .footer-brand img { filter: drop-shadow(0 4px 10px rgba(0,0,0,.2)); }
+footer h5 { color: #ffd166; }
+footer .col-lg-2 > a {
+  width: fit-content; max-width: 100%;
+  line-height: 1.6;
+}
+footer .col-lg-3 p {
+  display: flex; align-items: flex-start; gap: 10px;
+  overflow-wrap: anywhere;
+}
+footer .col-lg-3 p i { flex: 0 0 18px; }
+footer .social-links a {
+  width: 43px; height: 43px;
+  background: rgba(255,255,255,.08);
+  border-color: rgba(255,255,255,.22);
+}
+footer .social-links a:hover {
+  background: #ffc107; color: #071a35;
+  transform: translateY(-4px);
+}
+footer .copyright {
+  margin-top: 48px;
+  padding: 22px 12px;
+  background: rgba(0,0,0,.16);
+}
+@media (max-width: 767.98px) {
+  footer { padding-top: 44px; }
+  footer .container { padding-left: 22px; padding-right: 22px; }
+  footer .col-lg-2 > a { width: 100%; }
+  footer .copyright { margin-top: 28px; }
+}
+
+    
+
+/* ABOUT INSTITUTE SECTION — original styling retained */
+.about-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 45px 25px;
+}
+.about-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.about-title h1 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #123b70;
+    margin-bottom: 12px;
+}
+.title-line {
+    width: 85px;
+    height: 4px;
+    background: #e6a323;
+    border-radius: 5px;
+    margin: 0 auto 18px;
+}
+.about-title h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #c17b13;
+    line-height: 1.5;
+}
+.about-content {
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    border-left: 5px solid #123b70;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+.about-content p {
+    font-size: 16px;
+    color: #444;
+    text-align: justify;
+    margin-bottom: 18px;
+}
+.about-content p:last-child {
+    margin-bottom: 0;
+}
+.about-highlight {
+    margin-top: 25px;
+    padding: 18px;
+    background: #eef4fc;
+    border-radius: 8px;
+    color: #123b70;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+@media (max-width: 600px) {
+    .about-section { padding: 30px 15px; }
+    .about-title h1 { font-size: 28px; }
+    .about-title h2 { font-size: 18px; }
+    .about-content { padding: 22px 18px; }
+    .about-content p { font-size: 15px; }
+    .about-highlight { font-size: 16px; }
+}
+
+</style>
+</head>
+<body>
+    <canvas id="network"></canvas>
+<!-- NAVBAR 
+<div class="gov-top-bar-container">
+<p>🏛️Government of Odisha</p>
+</div>  -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+<div class="container">
+<a class="navbar-brand" href="index.html">
+<img alt="OMM Ganapati Institute Logo" class="institute0-logo" src="omgiit.png"/>
+      OMG <span>IIT</span>
+</a>
+<button class="navbar-toggler" data-bs-target="#mainNavbar" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="mainNavbar">
+<ul class="navbar-nav ms-auto align-items-lg-center">
+<li class="nav-item">
+<a class="nav-link" href="index.html">
+            Home
+          </a>
+</li><li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle active"
+       href="#"
+       id="aboutDropdown"
+       role="button"
+       data-bs-toggle="dropdown"
+       aria-expanded="false">
+        About Us
+    </a>
+
+    <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+
+        <li>
+            <a class="dropdown-item" href="about.html">
+                About Institute
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="mission.html">
+                Our Mission
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="vision.html">
+                Our Vision
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="aims-objectives.html">
+                Aims & Objectives
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="director.html">
+                Director's Message
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="infrastructure.html">
+                Infrastructure & Facilities
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="recognition.html">
+                Recognition & Affiliation
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="why-choose-us.html">
+                Why Choose Us
+            </a>
+        </li>
+
+    </ul>
+</li><li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="aboutDropdown"
+       role="button"
+       data-bs-toggle="dropdown"
+       aria-expanded="false">
+        E- Learning
+    </a>
+
+    <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+
+       <li class="dropend submenu-parent">
+
+    <a class="dropdown-item dropdown-toggle"
+       href="#"
+       data-bs-toggle="dropdown"
+       aria-expanded="false">
+        OSOU
+    </a>
+
+    <ul class="dropdown-menu">
+
+        <li>
+            <a class="dropdown-item" href="osou-ug.html">
+                UG (Undergraduate)
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="osou-pg.html">
+                PG (Postgraduate)
+            </a>
+        </li>
+
+    </ul>
+
+</li>
+
+        <li>
+            <a class="dropdown-item" href="vision.html">
+                OKCL
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="aims-objectives.html">
+                NIELIT
+            </a>
+        </li>
+
+    </ul>
+</li><li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="aboutDropdown"
+       role="button"
+       data-bs-toggle="dropdown"
+       aria-expanded="false">
+        Results
+    </a>
+
+    <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+
+        <li>
+            <a class="dropdown-item" href="https://student.nielit.gov.in/">
+                NIELIT
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="https://oscit.osou.ac.in/">
+                OSOU / OKCL
+            </a>
+        </li>
+    </ul>
+</li>
+
+</li>
+<li class="nav-item">
+<a class="nav-link" href="gallery.html">
+          Gallery
+          </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="contact.html">
+            Contact
+          </a>
+</li>
+<!-- LOGIN DROPDOWN -->
+<li class="nav-item login-nav-item"><div class="dropdown">
+<button aria-expanded="false" class="btn btn-warning btn-sm dropdown-toggle login-button" data-bs-toggle="dropdown" type="button">
+<i class="bi bi-box-arrow-in-right"></i>
+<span>Login</span>
+</button>
+<ul class="dropdown-menu dropdown-menu-end login-dropdown-menu">
+<li class="login-menu-heading">
+<h6>
+<i class="bi bi-shield-lock-fill me-1"></i>
+                  Login Portal
+                </h6>
+</li>
+<li>
+<hr class="dropdown-divider"/>
+</li>
+<!-- ADMIN -->
+<li>
+<a class="dropdown-item" href="admin-login.html">
+<span class="role-icon">
+<i class="bi bi-speedometer2"></i>
+</span>
+<span>
+                    Admin
+                  </span>
+</a>
+</li>
+<!-- ADMINISTRATOR -->
+<li>
+<a class="dropdown-item" href="administrator-login.html">
+<span class="role-icon">
+<i class="bi bi-person-badge-fill"></i>
+</span>
+<span>
+                    Administrator
+                  </span>
+</a>
+</li>
+<!-- DATA ENTRY OPERATOR -->
+<li>
+<a class="dropdown-item" href="data-entry-operator-login.html">
+<span class="role-icon">
+<i class="bi bi-keyboard-fill"></i>
+</span>
+<span>
+                    Data Entry Operator
+                  </span>
+</a>
+</li>
+<!-- FACULTY -->
+<li>
+<a class="dropdown-item" href="faculty-login.html">
+<span class="role-icon">
+<i class="bi bi-person-workspace"></i>
+</span>
+<span>
+                    Faculty
+                  </span>
+</a>
+</li>
+<!-- PARTNER -->
+<li>
+<a class="dropdown-item" href="partner-login.html">
+<span class="role-icon">
+<i class="bi bi-building-check"></i>
+</span>
+<span>
+                    Partner
+                  </span>
+</a>
+</li>
+<!-- STUDENT -->
+<li>
+<a class="dropdown-item" href="student-login.html">
+<span class="role-icon">
+<i class="bi bi-mortarboard-fill"></i>
+</span>
+<span>
+                    Student
+                  </span>
+</a>
+</li>
+</ul>
+</div></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- ABOUT INSTITUTE CONTENT -->
+<section class="about-section">
+
+    <!-- Page Heading -->
+
+    <div class="about-title">
+
+        <h1>About Institute!</h1>
+
+        <div class="title-line"></div>
+
+        <h2>
+            OMM GANAPATI INSTITUTE OF<br>
+            INFORMATION &amp; TECHNOLOGY
+        </h2>
+
+    </div>
+
+    <!-- Institute Description -->
+
+    <div class="about-content">
+
+        <p>
+        OMM GANAPATI INSTITUTE OF INFORMATION & TECHNOLOGY
+        (OMGIIT) is a computer education and skill development
+        institute located in NH-57 Road Side, Near Model Degree
+        College Boudh, Odisha, India-762026
+        The institute is dedicated to providing quality computer
+        education, digital literacy, technical knowledge, and
+        practical training to students and individuals who want
+        to develop their skills in the field of information
+        technology.
+        </p>
+
+        <p>
+        OMGIIT aims to create a learning environment where
+        students can gain knowledge, improve their abilities,
+        and prepare themselves for future career opportunities.
+        The institute focuses on practical-based education
+        along with theoretical learning so that students can
+        understand and apply technology in real-life situations.
+        </p>
+
+        <p>
+        The institute offers learning opportunities in various
+        computer-related fields, including basic computer
+        applications, MS Office, Advanced Excel, Tally with GST,
+        internet technology, website designing, programming,
+        database management, Python, Artificial Intelligence,
+        Internet of Things (IoT), Robotics, and other emerging
+        technologies.
+        </p>
+
+        <p>
+        OMGIIT believes that computer education should be
+        accessible to everyone. Therefore, the institute
+        encourages students from rural areas, economically
+        weaker sections, and disadvantaged backgrounds to
+        participate in digital learning and skill development.
+        Special importance is given to inclusive education
+        and opportunities for Persons with Disabilities (PwD).
+        </p>
+
+        <p>
+        Our objective is to develop confident, skilled,
+        responsible, and independent learners who can
+        contribute positively to society. We encourage
+        creativity, discipline, innovation, professional
+        development, and lifelong learning through technology.
+        </p>
+
+        <p>
+        With a commitment to quality education and continuous
+        improvement, OMM GANAPATI INSTITUTE OF INFORMATION
+        & TECHNOLOGY strives to support the educational,
+        digital, and technological development of Boudh,
+        Odisha, and beyond.
+        </p>
+
+        <div class="about-highlight">
+            Empowering Through Education & Skills.
+        </div>
+
+    </div>
+
+</section>
+
+
+    
+<script>
+// Close Popup
+function closeNotice() {
+  const popup = document.getElementById("noticePopup");
+
+  if (popup) {
+    popup.style.display = "none";
+  }
+}
+
+// Open Popup When Website Loads
+document.addEventListener("DOMContentLoaded", function () {
+  const popup = document.getElementById("noticePopup");
+
+  if (popup) {
+    popup.style.display = "flex";
+  }
+});
+
+// Click Outside Popup to Close
+const noticePopup = document.getElementById("noticePopup");
+if (noticePopup) {
+  noticePopup.addEventListener("click", function(event) {
+    if (event.target === this) closeNotice();
+  });
+}
+
+// ESC Key to Close
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Escape") {
+    closeNotice();
+  }
+});
+</script>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+<div class="row g-4">
+<div class="col-lg-5">
+<div class="footer-brand">
+<img alt="OMM Ganapati Institute Logo" class="institute0-logo" src="omgiit.png"/>
+
+          OMG <span>IIT</span>
+</div>
+<p>
+
+          OMM GANAPATI INSTITUTE OF INFORMATION & TECHNOLOGY
+          is committed to quality education, technology-based
+          learning and professional skill development.
+
+        </p>
+<!-- Social Links -->
+<div class="social-links mt-3">
+<a aria-label="Facebook" href="https://www.facebook.com/share/19giaaV6o2/" target="_blank">
+<i class="bi bi-facebook"></i>
+</a>
+<a aria-label="Instagram" href="https://www.instagram.com/omgiitedu_org?stkn=MTJremczemEzMzBxYg==" target="_blank">
+<i class="bi bi-instagram"></i>
+</a>
+<a aria-label="LinkedIn" href="https://www.linkedin.com/in/omgiit-boudh-744019418" target="_blank">
+<i class="bi bi-linkedin"></i>
+</a>
+<a aria-label="YouTube" href="https://youtube.com/@omgiit-edu-org?si=6D7tZumnOniC6uLH" target="_blank">
+<i class="bi bi-youtube"></i>
+</a>
+<a aria-label="Twitter / X" href="https://x.com/omgiit_boudh" target="_blank">
+<i class="bi bi-twitter-x"></i>
+</a>
+<a aria-label="WhatsApp" href="https://wa.me/+916371320268" target="_blank">
+<i class="bi bi-whatsapp"></i>
+</a>
+</div>
+</div>
+<div class="col-lg-2 col-md-4">
+<h5>
+          Quick Links
+        </h5>
+        <a href="https://www.upsc.gov.in/home/">
+          UPSE
+        </a>
+        <a href="https://www.ugc.gov.in/">
+          UGC
+        </a>
+        <a href="https://student.nielit.gov.in/">
+          NIELIT
+        </a>
+        <a href="https://bseodisha.nic.in/">
+          BSE Odisha
+        </a>
+        <a href="https://chseodisha.nic.in/">
+          CHSE Odisha
+        </a>
+        <a href="https://www.samsodisha.gov.in/">
+          SAMS Odisha
+        </a>  
+        <a href="https://www.osou.ac.in/">
+          OSOU Odisha
+        </a>
+      <a href="https://okcl.org/">
+          OKCL
+        </a>
+    </div>
+    <div class="col-lg-2 col-md-4">
+        <h5>
+          Guideline
+        </h5>
+        <a href="Onscreen PopUp.html">
+          Privacy Policy
+        </a>
+        <a href="courses.html">
+          Terms & Conditions
+        </a>
+        <a href="courses.html">
+          Academic Bank Registry
+        </a>
+        <a href="co.html">
+          Strategic Framework
+        </a>
+        <a href="professional_popup.html">
+          Evaluation Framework
+        </a>
+      </div>
+      <div class="col-lg-3 col-md-4">
+        <h5>
+          Contact Us
+        </h5>
+        <p>
+        <i class="bi bi-geo-alt-fill text-warning"></i>
+          NH-57 Road Side, Near Model Degree <br>College Boudh, Odisha, India-762026
+        </p>
+        <p>
+        <i class="bi bi-telephone-fill text-warning"></i>
+          +91 6371320268       
+        <p>
+        <i class="bi bi-envelope-fill text-warning"></i>
+          291260019@okcl.org
+        </p>
+        <p>
+        <i class="bi bi-envelope-fill text-warning"></i>
+          omgiit.edu@gmail.com
+        </p>
+      </p>
+    </div>
+  </div>
+  <div class="copyright">
+
+      ©
+      <span id="year"></span>
+      OMGIIT All Rights Reserved. Official Partner of OKCL | Certificates Issued by Odisha State Open University, Sambalpur <br/>
+      Developed By: Mr. Dharanidhara Rana
+    </div>
+</div>
+</footer>
+<!-- ======================================================
+     BOOTSTRAP JS
+====================================================== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+<!-- ======================================================
+     JAVASCRIPT
+====================================================== -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
+
+  const collapse = document.getElementById("mainNavbar");
+  const navList = collapse && collapse.querySelector(".navbar-nav");
+  if (!collapse || !navList) return;
+
+  // Close the mobile panel only after a real destination link is selected.
+  navList.querySelectorAll('a[href]:not([href="#"]):not(.dropdown-toggle)').forEach(link => {
+    link.addEventListener("click", () => {
+      if (window.matchMedia("(max-width: 991.98px)").matches &&
+          collapse.classList.contains("show") && window.bootstrap) {
+        window.bootstrap.Collapse.getOrCreateInstance(collapse).hide();
+      }
+    });
+  });
+
+  // Build a single More menu; original list items and hrefs are preserved.
+  const loginItem = navList.querySelector(".login-nav-item");
+  const moreItem = document.createElement("li");
+  moreItem.className = "nav-item dropdown more-nav-item";
+  moreItem.innerHTML = `
+    <a class="nav-link dropdown-toggle" href="#" id="moreNavDropdown"
+       role="button" data-bs-toggle="dropdown" aria-expanded="false">
+       More
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="moreNavDropdown"></ul>`;
+  const moreMenu = moreItem.querySelector(".dropdown-menu");
+  if (loginItem) navList.insertBefore(moreItem, loginItem);
+  else navList.appendChild(moreItem);
+
+  const desktopQuery = window.matchMedia("(min-width: 992px)");
+  let resizeFrame = 0;
+
+  function updateMoreMenu() {
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame = requestAnimationFrame(() => {
+      const allItems = Array.from(navList.children).filter(el =>
+        el !== moreItem && el !== loginItem && el.classList.contains("nav-item")
+      );
+
+      // Restore items first so every measurement starts from the same order.
+      allItems.forEach(item => navList.insertBefore(item, moreItem));
+      moreMenu.replaceChildren();
+
+      if (!desktopQuery.matches) {
+        moreItem.hidden = true;
+        return;
+      }
+
+      moreItem.hidden = false;
+      const navWidth = navList.clientWidth;
+      const loginWidth = loginItem ? loginItem.getBoundingClientRect().width + 8 : 0;
+      const moreWidth = moreItem.getBoundingClientRect().width + 8;
+      const styles = getComputedStyle(navList);
+      const gap = parseFloat(styles.columnGap || styles.gap) || 0;
+      const available = Math.max(0, navWidth - loginWidth - moreWidth - 8);
+
+      let used = 0;
+      const keep = [];
+      const move = [];
+      allItems.forEach(item => {
+        const itemWidth = item.getBoundingClientRect().width + gap;
+        if (used + itemWidth <= available || keep.length === 0 && itemWidth > available) {
+          keep.push(item); used += itemWidth;
+        } else {
+          move.push(item);
+        }
+      });
+
+      move.forEach(item => {
+        const label = item.querySelector(":scope > .nav-link");
+        const parentLi = document.createElement("li");
+        const parentLink = document.createElement("a");
+        parentLink.className = "dropdown-item fw-bold";
+        parentLink.href = label ? label.href : "#";
+        parentLink.textContent = label ? label.textContent.trim() : "Menu";
+        parentLi.appendChild(parentLink);
+        moreMenu.appendChild(parentLi);
+
+        // Preserve every destination inside a dropdown moved to More.
+        item.querySelectorAll(":scope > .dropdown-menu a.dropdown-item").forEach(nested => {
+          const childLi = document.createElement("li");
+          const childLink = document.createElement("a");
+          childLink.className = "dropdown-item ps-4";
+          childLink.href = nested.href;
+          childLink.textContent = "— " + nested.textContent.trim();
+          childLi.appendChild(childLink);
+          moreMenu.appendChild(childLi);
+        });
+        item.remove();
+      });
+      moreItem.hidden = move.length === 0;
+    });
+  }
+
+  updateMoreMenu();
+  window.addEventListener("resize", updateMoreMenu, { passive: true });
+  if (window.ResizeObserver) {
+    const observer = new ResizeObserver(updateMoreMenu);
+    observer.observe(collapse);
+  }
+  if (window.bootstrap) {
+    collapse.addEventListener("shown.bs.collapse", updateMoreMenu);
+  }
+});
+</script>
+
+
+
+<!-- Animation Script -->
+<script>const canvas = document.getElementById("network");
+const ctx = canvas.getContext("2d");
+
+let particles = [];
+let width, height;
+
+function resize() {
+    width = canvas.width = window.innerWidth;
+    height = canvas.height = window.innerHeight;
+
+    particles = [];
+
+    let count = Math.min(120,
+        Math.floor(width * height / 8500));
+
+    for (let i = 0; i < count; i++) {
+        particles.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.6,
+            vy: (Math.random() - 0.5) * 0.6,
+            r: Math.random() * 2.5 + 1
+        });
+    }
+}
+
+function animate() {
+    ctx.clearRect(0, 0, width, height);
+
+    particles.forEach((p, i) => {
+        p.x += p.vx;
+        p.y += p.vy;
+
+        if (p.x < 0 || p.x > width) p.vx *= -1;
+        if (p.y < 0 || p.y > height) p.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = "#f28a36";
+        ctx.shadowColor = "#ff9c42";
+        ctx.shadowBlur = 10;
+        ctx.fill();
+        ctx.shadowBlur = 0;
+
+        for (let j = i + 1; j < particles.length; j++) {
+            const q = particles[j];
+            const dx = p.x - q.x;
+            const dy = p.y - q.y;
+            const distance = Math.hypot(dx, dy);
+
+            if (distance < 145) {
+                ctx.beginPath();
+                ctx.moveTo(p.x, p.y);
+                ctx.lineTo(q.x, q.y);
+
+                ctx.strokeStyle =
+                    `rgba(235,130,40,${0.35 * (1-distance/145)})`;
+
+                ctx.lineWidth = 0.8;
+                ctx.stroke();
+            }
+        }
+    });
+
+    requestAnimationFrame(animate);
+}
+
+window.addEventListener("resize", resize);
+
+resize();
+animate();
+</script>
+
+</body>
+</html>
