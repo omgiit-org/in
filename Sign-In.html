@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>index</title>
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Poppins:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Design CSS is embedded below; no external index-style.css required. -->
+<style>
+    /* Header and Footer styles only. Other section styles removed. */
+
+:root{--aca-ink:#17233f;--aca-muted:#68758b;--aca-blue:#123b78;
+ --aca-blue2:#1e5ca8;--aca-orange:#f28a36;--aca-gold:#ffb24a;
+ --aca-pale:#f4f7fc;--aca-line:#e5eaf2;--aca-white:#fff;
+ --aca-shadow:0 16px 45px rgba(24,48,86,.10);
+ --aca-radius:18px;    --primary: #FF5C28;
+    --primary-light: #FF7A45;
+    --secondary: #FF9A3C;
+    --accent: #FFD0BC;
+    --text-dark: #1A0A00;
+    --text-gray: #8A4A2A;
+    --bg-gradient-start: #FFF7F4;
+    --bg-gradient-end: #FFF0EA;
+    --success: #28a745;
+    --error: #dc3545;
+    --white: #ffffff;}
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth;scroll-padding-top:0px;}
+
+body{margin:0;background:transparent;color:var(--aca-ink);font-family:Inter,Arial,sans-serif;font-size:15px;line-height:1.7;overflow-x:hidden;}
+/* Animetion */
+#network {position: fixed;inset: 0;width: 100%;height: 100%;z-index: -1;}
+/* Animetion End */
+img{max-width:100%;height:auto;}
+
+a{color:inherit;text-decoration:none}
+
+button{font:inherit}
+
+.header{position:sticky;top:0;z-index:1000;background:rgba(255, 255, 255, 0.96);backdrop-filter:blur(14px);box-shadow:0 5px 25px rgba(18,42,78,.08);border-bottom:1px solid rgba(226,233,243,.8)}
+
+.navbar{width:min(1280px,94%);min-height:82px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:22px}
+
+.brand{display:flex;align-items:center;gap:8px;flex-shrink:0}
+
+.brand img{width:54px;height:54px;object-fit:contain}
+
+.brand-text h2{margin:0;font-size:24px;font-weight:800;letter-spacing:-1px;color:var(--aca-blue)}
+
+.brand-text h2 span,
+.footer-col h2 span{color:var(--aca-orange)}
+
+.nav-menu{display:flex;align-items:center;gap:5px;list-style:none;margin:0;padding:0}
+
+.nav-menu>li{position:relative}
+
+.nav-menu>li>a{display:flex;align-items:center;gap:7px;padding:10px 10px;color:#293852;font-size:13px;font-weight:700;border-radius:9px;transition:.25s}
+
+.nav-menu>li>a:hover,
+.nav-menu>li.open>a{background:#fff3e8;color:#d86c1b}
+
+.dropdown,
+.submenu{position:absolute;top:100%;left:0;min-width:300px;padding:9px;margin:8px 0 0;list-style:none;background:#fff;border:1px solid var(--aca-line);border-radius:13px;box-shadow:var(--aca-shadow);opacity:0;visibility:hidden;transform:translateY(8px);transition:.22s;z-index:20}
+
+.has-dropdown:hover>.dropdown,
+.has-dropdown:focus-within>.dropdown,
+.has-dropdown.open>.dropdown{opacity:1;visibility:visible;transform:translateY(0)}
+
+.dropdown li{position:relative}
+
+.dropdown a{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:8px;color:#35435c;font-size:13px;font-weight:600}
+
+.dropdown a:hover{background:#fff4e9;color:#d96e20}
+
+.submenu{top:0;left:100%;margin:0 0 0 7px}
+
+.has-submenu:hover>.submenu,
+.has-submenu:focus-within>.submenu,
+.has-submenu.open>.submenu{opacity:1;visibility:visible;transform:none}
+
+.nav-buttons{display:flex;align-items:center;gap:8px;flex-shrink:0}
+
+.nav-btn{display:inline-flex;align-items:center;gap:7px;padding:10px 15px;border-radius:9px;font-size:12px;font-weight:800;transition:.25s}
+
+.nav-btn.signin{border:1px solid #a1adc0;color:var(--aca-blue);background-color: #e2e5e9;}
+
+.nav-btn.enroll{background: linear-gradient(135deg, var(--primary), var(--secondary));color:#fff;box-shadow:0 6px 15px #f28a3640}
+
+.nav-btn:hover{transform:translateY(-3px);filter:brightness(1.04)}
+
+.menu-toggle{display:none;
+    border:0;
+    background:var(--aca-blue);
+    color:#fff;
+    border-radius:12px;
+    width:43px;
+    height:43px;
+    font-size:24px;
+    margin: 0 0;
+    padding: 0 0;}
+
+.menu-toggle:hover{transform:translateY(-3px);
+    filter:brightness(1.04);}
+
+.footer{background:#101f3b;color:#d6deea;padding:62px 0 0}
+
+.footer-container{width:min(1180px,92%);margin:auto;display:grid;grid-template-columns:1.35fr 1fr 1fr 1.25fr;gap:35px;padding-bottom:42px}
+
+.footer-col{min-width:0}
+
+.footer-logo{width:58px;height:58px;object-fit:contain;float:left;margin:0 12px 8px 0}
+
+.footer-col h2{color:#fff;font-size:24px;margin:7px 0 12px}
+
+.footer-col h3{font-size:15px;color:#fff;margin:8px 0 20px}
+
+.footer-col p{clear:both;color:#b8c4d6;font-size:12px;line-height:1.8}
+
+.footer-col ul{list-style:none;margin:0;padding:0}
+
+.footer-col li{margin:9px 0}
+
+.footer-col li a{color:#bac7d9;font-size:12px;transition:.2s}
+
+.footer-col li a:hover{color:#ffad63;padding-left:4px}
+
+.footer-col>p i{color:#ffab61;margin-right:7px}
+
+.social-links{display:flex;gap:8px;flex-wrap:wrap}
+
+.social-links a{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#ffffff14;color:#fff;transition:.2s}
+
+.social-links a:hover{background:var(--aca-orange);transform:translateY(-3px)}
+
+.footer-bottom{text-align:center;border-top:1px solid #ffffff1c;padding:20px 4%;color:#aebbd0;font-size:11px}
+
+.footer-bottom p{margin:0;color:#aebbd0}
+
+.footer-bottom i{color:#ffad63}
+
+@media (max-width:1150px){
+.navbar{flex-wrap:wrap;padding:12px 0}
+.menu-toggle{display:block;order:3}
+.nav-buttons{margin-left:auto}
+.nav-menu{display:none;order:4;flex-basis:100%;align-items:stretch;flex-direction:column;gap:2px;padding:10px 0}
+.nav-menu.active{display:flex}
+.nav-menu>li>a{padding:12px 14px}
+.dropdown,
+.submenu{position:static;display:none;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;background:#f7f9fc;margin:3px 0 8px 15px;min-width:0}
+.has-dropdown.open>.dropdown,
+.has-submenu.open>.submenu{display:block}
+.submenu{margin-left:15px}
+}
+
+@media (max-width:850px){
+.footer-container{grid-template-columns:1fr 1fr}
+}
+
+@media (max-width:560px){
+body{font-size:14px}
+.navbar{width:92%;min-height:70px;gap:10px}
+.brand img{width:45px;height:45px}
+.brand-text h2{font-size:23px}
+.nav-buttons{order:2;margin-left:auto;gap:5px}
+.nav-btn{padding:8px 10px;font-size:10px}
+.nav-btn.signin{display:flex}
+.menu-toggle{order:3;width:39px;height:39px}
+.footer-container{grid-template-columns:1fr;gap:22px}
+.footer{padding-top:42px}
+.footer-bottom{font-size:10px}
+}
+
+@media (prefers-reduced-motion:reduce){
+*{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
+@media (max-width: 1150px){
+html,
+body{width: 100%;
+        max-width: 100%;
+        overflow-x: clip;}
+.header,
+.navbar,
+.nav-menu,
+.nav-buttons{min-width: 0;}
+.navbar{flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px 0;}
+.brand{min-width: 0;}
+.nav-menu{min-width: 0;
+        width: 100%;}
+.nav-menu > li,
+.nav-menu > li > a{min-width: 0;}
+.dropdown,
+.submenu{max-width: min(92vw, 360px);
+        overflow-wrap: anywhere;}
+.footer-container{min-width: 0;
+        max-width: 100%;}
+}
+
+@media (min-width: 577px) and (max-width: 991px){
+.navbar{width: 94%;
+        min-height: 72px;}
+.brand img{width: 48px;
+        height: 48px;}
+.nav-buttons{margin-left: auto;}
+.nav-btn{padding: 9px 12px;
+        font-size: 11px;}
+.footer-container{grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;}
+}
+
+@media (max-width: 576px){
+html{scroll-padding-top: 72px;}
+body{width: 100%;
+        max-width: 100%;
+        font-size: 14px;
+        overflow-x: clip;}
+.header{width: 100%;}
+.navbar{width: 94%;
+        min-height: 66px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 0;}
+.brand{flex: 0 1 auto;
+        gap: 6px;}
+.brand img{width: 42px;
+        height: 42px;}
+.brand-text h2{font-size: 21px;
+        letter-spacing: -.6px;}
+.menu-toggle{display: inline-flex;
+        flex: 0 0 40px;
+        width: 40px;
+        height: 40px;
+        align-items: center;
+        justify-content: center;
+        margin-left: 0;
+        font-size: 23px;}
+.nav-buttons{order: 2;
+        display: flex;
+        flex: 1 1 auto;
+        justify-content: flex-end;
+        gap: 5px;
+        margin-left: auto;
+        min-width: 0;}
+.nav-btn{min-height: 34px;
+        padding: 7px 9px;
+        gap: 4px;
+        border-radius: 7px;
+        font-size: 10px;
+        white-space: nowrap;}
+.nav-menu{order: 4;
+        display: none;
+        flex: 0 0 100%;
+        width: 100%;
+        max-height: min(72vh, 560px);
+        overflow-x: hidden;
+        overflow-y: auto;
+        padding: 8px 0 12px;
+        background: #fff;
+        border-top: 1px solid var(--aca-line);
+        -webkit-overflow-scrolling: touch;}
+.nav-menu.active{display: flex;}
+.nav-menu > li{width: 100%;}
+.nav-menu > li > a{width: 100%;
+        padding: 11px 12px;
+        font-size: 13px;}
+.dropdown,
+.submenu{position: static;
+        display: none;
+        width: calc(100% - 12px);
+        max-width: none;
+        min-width: 0;
+        margin: 3px 0 8px 12px;
+        padding: 7px;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border: 1px solid var(--aca-line);
+        background: #f7f9fc;}
+.has-dropdown.open > .dropdown,
+.has-submenu.open > .submenu{display: block;}
+.dropdown a,
+.submenu a{padding: 10px;
+        font-size: 12px;
+        white-space: normal;}
+.footer{padding: 38px 0 0;}
+.footer-container{width: 90%;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+        padding-bottom: 28px;}
+.footer-col{min-width: 0;}
+.footer-col p,
+.footer-col li a{overflow-wrap: anywhere;}
+.footer-bottom{padding: 16px 5%;
+        font-size: 10px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;}
+img{max-width: 100%;}
+}
+
+@media (max-width: 380px){
+.navbar{width: 96%;
+        gap: 6px;}
+.brand img{width: 36px;
+        height: 36px;}
+.brand-text h2{font-size: 19px;}
+.menu-toggle{flex-basis: 36px;
+        width: 36px;
+        height: 36px;}
+.nav-btn{padding: 6px 7px;
+        font-size: 9px;}
+}
+
+</style>
+
+<style>
+/* Sign-in page styles only; uploaded header and footer styles remain intact. */
+.signin-page{position:relative;z-index:1;min-height:calc(100vh - 82px);display:grid;place-items:center;padding:54px 18px 64px;background:linear-gradient(135deg,rgba(255,248,243,.84),rgba(242,247,255,.78));}
+.signin-shell{width:min(100%,480px);position:relative;}
+.signin-card{position:relative;overflow:hidden;background:rgba(255,255,255,.94);border:1px solid rgba(226,233,243,.95);border-radius:25px;box-shadow:0 24px 70px rgba(24,48,86,.15);padding:34px 38px 30px;backdrop-filter:blur(16px);}
+.signin-card:before{content:"";position:absolute;top:0;left:0;width:100%;height:5px;background:linear-gradient(90deg,#c66b4c,#f28a36,#ffbd72);}
+.signin-brandmarks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.signin-logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    display: block;
+}
+.signin-program{text-align:center;margin-bottom:22px;}
+.signin-program h1{font-size:clamp(20px,3vw,24px);font-weight:800;letter-spacing:-.7px;color:#26364f;margin:0 0 2px;}
+.signin-program h1 span{color:#c77959;}
+.signin-program p{margin:0;color:#758196;font-size:11px;font-weight:700;letter-spacing:1.1px;}
+.signin-title{text-align:center;font-size:21px;font-weight:800;color:#26364f;margin:0 0 24px;}
+.signin-form .field{margin-bottom:17px;}
+.signin-form label{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:13px;font-weight:700;color:#3b4960;margin:0 0 7px;}
+.signin-form input[type="text"],.signin-form input[type="password"],.signin-form input[type="email"],.signin-form input[type="number"]{width:100%;height:48px;border:1px solid #dce4ef;border-radius:12px;background:#f1f5fa;padding:0 14px;color:#26364f;font:500 14px Inter,Arial,sans-serif;outline:none;transition:.2s;}
+.signin-form input:focus{border-color:#e28a58;box-shadow:0 0 0 4px rgba(242,138,54,.13);background:#fff;}
+.signin-form input::placeholder{color:#9aa5b5;}
+.signin-form .forgot-link{font-size:12px;color:#b76b50;font-weight:700;text-decoration:none;}
+.signin-form .forgot-link:hover,.signin-register a:hover{text-decoration:underline;}
+.password-wrap{position:relative;}
+.password-wrap input{padding-right:48px!important;}
+.password-toggle{position:absolute;right:7px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;background:transparent;color:#718096;border-radius:9px;cursor:pointer;font-size:17px;}
+.password-toggle:hover{background:#e7edf5;color:#234b7d;}
+.signin-options{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:3px 0 18px;font-size:12px;color:#59677d;}
+.remember-option{display:flex;align-items:center;gap:8px;cursor:pointer;font-weight:600;}
+.remember-option input{width:16px;height:16px;accent-color:#d66f3e;}
+.captcha-box{display:flex;align-items:center;gap:10px;margin-top:4px;}
+.captcha-question{flex:1;min-height:46px;display:flex;align-items:center;justify-content:center;border:1px dashed #e0a27f;border-radius:11px;background:#fff8f3;color:#8c563c;font-size:16px;font-weight:800;letter-spacing:1px;}
+.captcha-refresh{height:44px;width:45px;border:1px solid #dce4ef;border-radius:11px;background:#fff;color:#52647e;cursor:pointer;font-size:18px;}
+.captcha-refresh:hover{background:#fff2e9;color:#c66b4c;}
+.captcha-box input{flex:1;min-width:0;}
+.signin-submit{width:100%;height:49px;border:0;border-radius:14px;background:linear-gradient(135deg,#c96a43,#e77b43);color:#fff;font-size:14px;font-weight:800;letter-spacing:.2px;box-shadow:0 9px 20px rgba(214,111,62,.24);cursor:pointer;transition:.22s;margin-top:3px;}
+.signin-submit:hover{transform:translateY(-3px);filter:brightness(1.04);box-shadow:0 12px 24px rgba(214,111,62,.3);}
+.signin-submit:active{transform:translateY(0);}
+.signin-register{text-align:center;margin:20px 0 0;color:#69778c;font-size:13px;}
+.signin-register a{color:#c66b4c;font-weight:800;text-decoration:none;margin-left:4px;}
+.signin-back{display:flex;justify-content:center;margin-top:16px;}
+.signin-back a{display:inline-flex;align-items:center;gap:8px;color:#53637a;font-size:13px;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:30px;transition:.2s;}
+.signin-back a:hover{background:#eef2f7;color:#1f4778;transform:translateY(-3px);filter:brightness(1.04);}
+.signin-notice{display:none;margin:0 0 15px;padding:10px 12px;border-radius:10px;font-size:12px;line-height:1.5;}
+.signin-notice.show{display:block;}
+.signin-notice.error{background:#fff0f0;color:#a83232;border:1px solid #f5d0d0;}
+.signin-notice.success{background:#eefaf2;color:#247342;border:1px solid #cdebd7;}
+.signin-security{text-align:center;color:#98a3b3;font-size:10px;margin-top:16px;}
+@media(max-width:576px){
+ .signin-page{min-height:calc(100vh - 66px);padding:30px 13px 40px;}
+ .signin-card{padding:28px 21px 24px;border-radius:21px;}
+ .signin-brandmarks{margin-bottom:19px;gap:14px;}
+ .signin-mark{width:56px;height:56px;font-size:25px;}
+ .signin-title{margin-bottom:20px;}
+ .signin-form input[type="text"],.signin-form input[type="password"],.signin-form input[type="email"],.signin-form input[type="number"]{height:46px;}
+}
+@media(max-width:360px){
+ .signin-card{padding:25px 16px 21px;}
+ .signin-options{font-size:11px;}
+ .captcha-box{gap:7px;}
+}
+@media(prefers-reduced-motion:reduce){.signin-submit,.signin-form input{transition:none!important;}}
+</style>
+
+</head>
+<body>
+
+<header class="header">
+
+<nav class="navbar">
+
+<!-- COMPANY LOGO AND NAME -->
+
+<a href="index.html" class="brand">
+
+<img src="omgiit.png" alt="OMGIIT Logo">
+
+<div class="brand-text">
+<h2>OMG<span>IIT</span></h2>
+</div>
+
+</a>
+
+<!-- MOBILE MENU -->
+
+<button class="menu-toggle" id="menuToggle"
+aria-label="Open navigation menu"
+aria-expanded="false">
+<i class="bi bi-list"></i>
+</button>
+
+<!-- NAVIGATION MENU -->
+
+<ul class="nav-menu" id="navMenu">
+
+<li>
+<a href="index.html">
+<i class="bi bi-house-door"></i> Home
+</a>
+</li>
+
+<!-- ABOUT DROPDOWN -->
+
+<li class="has-dropdown">
+
+<a href="#">
+<i class="bi bi-building"></i>
+About <i class="bi bi-chevron-down arrow"></i>
+</a>
+
+<ul class="dropdown">
+
+<li><a href="about.html"><i class="bi bi-info-circle"></i> About Institute</a></li>
+
+<li><a href="mission.html"><i class="bi bi-bullseye"></i> Our Mission</a></li>
+
+<li><a href="vision.html"><i class="bi bi-eye"></i> Our Vision</a></li>
+
+<li><a href="director.html"><i class="bi bi-person-badge"></i> Director's Message</a></li>
+
+<li><a href="aims.html"><i class="bi bi-list-check"></i> Aims & Objectives</a></li>
+
+<li><a href="infrastructure.html"><i class="bi bi-buildings"></i> Infrastructure & Facilities</a></li>
+
+<li><a href="recognition.html"><i class="bi bi-award"></i> Recognition & Affiliation</a></li>
+
+<li><a href="why-omgiit.html"><i class="bi bi-star"></i> Why Choose OMGIIT</a></li>
+
+</ul>
+</li>
+
+<!-- E-LEARNING DROPDOWN -->
+
+<li class="has-dropdown">
+
+<a href="#">
+<i class="bi bi-mortarboard"></i>
+E-Learning <i class="bi bi-chevron-down arrow"></i>
+</a>
+
+<ul class="dropdown">
+
+<!-- OKCL SUBMENU -->
+
+<li class="has-submenu">
+<a href="#">OKCL Courses</a>
+
+<ul class="submenu">
+<li><a href="os-cit.html">OS-CIT</a></li>
+<li><a href="os-cit-a.html">OS-CIT A</a></li>
+<li><a href="os-cit-aplus.html">OS-CIT A+</a></li>
+<li><a href="ococ.html">OCOC</a></li>
+</ul>
+</li>
+
+<!-- NIELIT SUBMENU -->
+
+<li class="has-submenu">
+<a href="#">NIELIT Courses</a>
+
+<ul class="submenu">
+<li><a href="acc.html">ACC</a></li>
+<li><a href="bcc.html">BCC</a></li>
+<li><a href="ccc.html">CCC</a></li>
+<li><a href="ccc-plus.html">CCC+</a></li>
+<li><a href="ecc.html">ECC</a></li>
+<li><a href="olevel.html">O Level</a></li>
+<li><a href="alevel.html">A Level</a></li>
+</ul>
+</li>
+
+<li><a href="notebook.html"><i class="bi bi-journal-text"></i> Note Book</a></li>
+
+<li><a href="assignment.html"><i class="bi bi-file-earmark-text"></i> Assignments</a></li>
+
+<li><a href="previous-questions.html"><i class="bi bi-question-circle"></i> Previous Questions & Answers</a></li>
+
+<li><a href="study-material.html"><i class="bi bi-book"></i> Study Materials</a></li>
+
+</ul>
+</li>
+
+<!-- RESULT DROPDOWN -->
+
+<li class="has-dropdown">
+
+<a href="#">
+<i class="bi bi-clipboard-data"></i>
+Result <i class="bi bi-chevron-down arrow"></i>
+</a>
+
+<ul class="dropdown">
+<!--
+<li><a href="result-okcl.html"><i class="bi bi-patch-check"></i> OKCL Result</a></li> -->
+
+<li><a href="https://student.nielit.gov.in/"><i class="bi bi-patch-check"></i> NIELIT Result</a></li>
+
+<li><a href="https://oscit.osou.ac.in/"><i class="bi bi-patch-check"></i> OSOU Result</a></li>
+
+</ul>
+</li>
+
+<li>
+<a href="contact.html">
+<i class="bi bi-telephone"></i> Contact Us
+</a>
+</li>
+
+</ul>
+
+<!-- SIGN IN AND ENROLL BUTTONS -->
+
+<div class="nav-buttons">
+
+<a href="Sign-In.html" class="nav-btn signin">
+<i class="bi bi-box-arrow-in-right"></i> Sign In
+</a>
+
+<a href="Register.html" class="nav-btn enroll">
+<i class="bi bi-person-plus-fill"></i> Register
+</a>
+
+</div>
+
+</nav>
+</header>
+ <canvas id="network"></canvas>
+ 
+<!-- Animation Script -->
+<script>const canvas = document.getElementById("network");
+const ctx = canvas.getContext("2d");
+
+let particles = [];
+let width, height;
+
+function resize() {
+    width = canvas.width = window.innerWidth;
+    height = canvas.height = window.innerHeight;
+
+    particles = [];
+
+    let count = Math.min(120,
+        Math.floor(width * height / 8500));
+
+    for (let i = 0; i < count; i++) {
+        particles.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.6,
+            vy: (Math.random() - 0.5) * 0.6,
+            r: Math.random() * 2.5 + 1
+        });
+    }
+}
+
+function animate() {
+    ctx.clearRect(0, 0, width, height);
+
+    particles.forEach((p, i) => {
+        p.x += p.vx;
+        p.y += p.vy;
+
+        if (p.x < 0 || p.x > width) p.vx *= -1;
+        if (p.y < 0 || p.y > height) p.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = "#f28a36";
+        ctx.shadowColor = "#ff9c42";
+        ctx.shadowBlur = 10;
+        ctx.fill();
+        ctx.shadowBlur = 0;
+
+        for (let j = i + 1; j < particles.length; j++) {
+            const q = particles[j];
+            const dx = p.x - q.x;
+            const dy = p.y - q.y;
+            const distance = Math.hypot(dx, dy);
+
+            if (distance < 145) {
+                ctx.beginPath();
+                ctx.moveTo(p.x, p.y);
+                ctx.lineTo(q.x, q.y);
+
+                ctx.strokeStyle =
+                    `rgba(235,130,40,${0.35 * (1-distance/145)})`;
+
+                ctx.lineWidth = 0.8;
+                ctx.stroke();
+            }
+        }
+    });
+
+    requestAnimationFrame(animate);
+}
+
+window.addEventListener("resize", resize);
+
+resize();
+animate();
+</script>
+
+
+<main class="signin-page">
+  <section class="signin-shell" aria-labelledby="signinHeading">
+    <div class="signin-card">
+
+        <div class="signin-brandmarks" aria-label="Learning programme partners">
+                <img src="omgiit.png"alt="OMGIIT Logo"class="signin-logo">
+        </div>
+
+      <div class="signin-program">
+        <h1>OMG<span>IIT</span></h1>
+        <p>Omm Ganapati Institute of Information & Technology</p>
+      </div>
+
+      <h2 class="signin-title" id="signinHeading">Sign In</h2>
+      <div class="signin-notice" id="signinNotice" role="status" aria-live="polite"></div>
+
+      <form class="signin-form" id="signinForm" novalidate>
+        <div class="field">
+          <label for="loginId">Email Address / Login ID <span aria-hidden="true">*</span></label>
+          <input type="text" id="loginId" name="loginId" placeholder="Enter your Email Address or Login ID" autocomplete="username" required>
+        </div>
+
+        <div class="field">
+          <label for="password">
+            <span>Password <span aria-hidden="true">*</span></span>
+            <a class="forgot-link" href="forgot-password.html">Forgot Password?</a>
+          </label>
+          <div class="password-wrap">
+            <input type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
+            <button class="password-toggle" type="button" id="togglePassword" aria-label="Show password" title="Show password">
+              <i class="bi bi-eye"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="signin-options">
+          <label class="remember-option" for="rememberMe">
+            <input type="checkbox" id="rememberMe" name="rememberMe">
+            Remember me
+          </label>
+          <span><i class="bi bi-shield-lock"></i> Secure sign in</span>
+        </div>
+
+        <div class="field">
+          <label for="captchaAnswer">Security Verification <span aria-hidden="true">*</span></label>
+          <div class="captcha-box">
+            <div class="captcha-question" id="captchaQuestion" aria-label="Captcha question">Loading…</div>
+            <button class="captcha-refresh" type="button" id="refreshCaptcha" aria-label="Refresh captcha" title="Refresh captcha">
+              <i class="bi bi-arrow-clockwise"></i>
+            </button>
+            <input type="number" id="captchaAnswer" name="captchaAnswer" placeholder="Answer" inputmode="numeric" required>
+          </div>
+        </div>
+
+        <button class="signin-submit" type="submit">Sign In <i class="bi bi-arrow-right"></i></button>
+      </form>
+
+      <p class="signin-register">New User? <a href="register.html">Register Now</a></p>
+      <div class="signin-back">
+        <a href="index.html"><i class="bi bi-arrow-left"></i> Back To Home</a>
+      </div>
+      <div class="signin-security"><i class="bi bi-lock-fill"></i> Your sign-in details are protected</div>
+    </div>
+  </section>
+</main>
+
+<script>
+(function () {
+  const form = document.getElementById('signinForm');
+  const password = document.getElementById('password');
+  const toggle = document.getElementById('togglePassword');
+  const notice = document.getElementById('signinNotice');
+  const question = document.getElementById('captchaQuestion');
+  const answer = document.getElementById('captchaAnswer');
+  let captchaResult = 0;
+
+  function createCaptcha() {
+    const a = Math.floor(Math.random() * 8) + 2;
+    const b = Math.floor(Math.random() * 8) + 1;
+    captchaResult = a + b;
+    question.textContent = a + ' + ' + b + ' = ?';
+    answer.value = '';
+  }
+
+  function showNotice(message, type) {
+    notice.textContent = message;
+    notice.className = 'signin-notice show ' + type;
+  }
+
+  toggle.addEventListener('click', function () {
+    const showing = password.type === 'password';
+    password.type = showing ? 'text' : 'password';
+    toggle.innerHTML = showing ? '<i class="bi bi-eye-slash"></i>' : '<i class="bi bi-eye"></i>';
+    toggle.setAttribute('aria-label', showing ? 'Hide password' : 'Show password');
+    toggle.title = showing ? 'Hide password' : 'Show password';
+  });
+
+  document.getElementById('refreshCaptcha').addEventListener('click', createCaptcha);
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    const loginId = document.getElementById('loginId').value.trim();
+    const passwordValue = password.value;
+
+    if (!loginId || !passwordValue || answer.value.trim() === '') {
+      showNotice('Please enter your Login ID, password and captcha answer.', 'error');
+      return;
+    }
+    if (Number(answer.value) !== captchaResult) {
+      showNotice('Captcha answer is incorrect. Please try again.', 'error');
+      createCaptcha();
+      return;
+    }
+
+    showNotice('Form validated. Connect this page to your secure PHP/MySQL authentication backend to sign in.', 'success');
+    createCaptcha();
+  });
+
+  createCaptcha();
+})();
+</script>
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- INSTITUTE DETAILS -->
+
+<div class="footer-col">
+
+<img src="omgiit.png" class="footer-logo" alt="OMGIIT Logo">
+
+<h2>OMG<span>IIT</span></h2>
+
+<p>
+    OMM GANAPATI INSTITUTE OF INFORMATION & TECHNOLOGY
+    is committed to quality education, technology-based
+    learning and professional skill development.
+</p>
+
+<!-- Social Links -->
+<div class="social-links mt-3">
+<a aria-label="Facebook" href="https://www.facebook.com/share/19giaaV6o2/" target="_blank">
+<i class="bi bi-facebook"></i>
+</a>
+<a aria-label="Instagram" href="https://www.instagram.com/omgiitedu_org?stkn=MTJremczemEzMzBxYg==" target="_blank">
+<i class="bi bi-instagram"></i>
+</a>
+<a aria-label="LinkedIn" href="https://www.linkedin.com/in/omgiit-boudh-744019418" target="_blank">
+<i class="bi bi-linkedin"></i>
+</a>
+<a aria-label="YouTube" href="https://youtube.com/@omgiit-edu-org?si=6D7tZumnOniC6uLH" target="_blank">
+<i class="bi bi-youtube"></i>
+</a>
+<a aria-label="Twitter / X" href="https://x.com/omgiit_boudh" target="_blank">
+<i class="bi bi-twitter-x"></i>
+</a>
+<a aria-label="WhatsApp" href="https://wa.me/+916371320268" target="_blank">
+<i class="bi bi-whatsapp"></i>
+</a>
+</div>
+
+</div>
+
+<!-- QUICK LINKS -->
+
+<div class="footer-col">
+
+<h3>Quick Links</h3>
+
+<ul>
+<li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+<li><a href="about.html"><i class="bi bi-chevron-right"></i> About Institute</a></li>
+<li><a href="elearning.html"><i class="bi bi-chevron-right"></i> E-Learning</a></li>
+<li><a href="result.html"><i class="bi bi-chevron-right"></i> Result</a></li>
+<li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact Us</a></li>
+</ul>
+
+</div>
+
+<!-- COURSES -->
+
+<div class="footer-col">
+
+<h3>Our Courses</h3>
+
+<ul>
+<li><a href="os-cit.html"><i class="bi bi-chevron-right"></i> OS-CIT</a></li>
+<li><a href="os-cit-a.html"><i class="bi bi-chevron-right"></i> OS-CIT A</a></li>
+<li><a href="os-cit-aplus.html"><i class="bi bi-chevron-right"></i> OS-CIT A+</a></li>
+<li><a href="nielit.html"><i class="bi bi-chevron-right"></i> NIELIT Courses</a></li>
+<li><a href="ococ.html"><i class="bi bi-chevron-right"></i> OCOC</a></li>
+</ul>
+
+</div>
+
+<!-- CONTACT -->
+
+<div class="footer-col">
+
+<h3>Contact Information</h3>
+
+<p><i class="bi bi-geo-alt-fill"></i>
+NH-57 Road Side, Near Model Degree <br>College,
+Boudh, Odisha - 762026</p>
+
+<p><i class="bi bi-telephone-fill"></i>
++91 6371320268</p>
+
+<p><i class="bi bi-envelope-fill"></i>
+omgiit.edu@gmail.com</p>
+
+
+</div>
+
+</div>
+
+<!-- COPYRIGHT -->
+
+<div class="footer-bottom">
+
+<p>
+<i class="bi bi-c-circle"></i>
+<span id="year">2026</span> OMGIIT All Rights Reserved. Official Partner of OKCL | Certificates Issued by Odisha State Open University, Sambalpur,
+ <i>Developed By: Mr. Dharanidhara Rana</i>
+</p>
+
+</div>
+
+</footer>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+    const year = document.getElementById("year");
+
+    if (year) year.textContent = new Date().getFullYear();
+    if (!menuToggle || !navMenu) return;
+
+    menuToggle.addEventListener("click", function () {
+        const opened = navMenu.classList.toggle("active");
+        menuToggle.innerHTML = opened
+            ? '<i class="bi bi-x-lg"></i>'
+            : '<i class="bi bi-list"></i>';
+        menuToggle.setAttribute("aria-expanded", String(opened));
+    });
+
+    document.querySelectorAll(".has-dropdown > a, .has-submenu > a").forEach(function (link) {
+        link.addEventListener("click", function (event) {
+            if (window.innerWidth <= 1150) {
+                event.preventDefault();
+                this.parentElement.classList.toggle("open");
+            }
+        });
+    });
+
+    document.querySelectorAll(".nav-menu a").forEach(function (link) {
+        if (!link.parentElement.classList.contains("has-dropdown") &&
+            !link.parentElement.classList.contains("has-submenu")) {
+            link.addEventListener("click", function () {
+                if (window.innerWidth <= 1150) {
+                    navMenu.classList.remove("active");
+                    menuToggle.innerHTML = '<i class="bi bi-list"></i>';
+                    menuToggle.setAttribute("aria-expanded", "false");
+                }
+            });
+        }
+    });
+});
+</script>
+
+
+</body>
+</html>
